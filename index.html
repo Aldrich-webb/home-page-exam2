@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub - Educational Resource Center</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-mortarboard-fill me-2"></i>EduHub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories-section">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div id="introduction" class="hero-content">
+                        <h1 class="display-4 fw-bold text-white mb-4">
+                            Your Gateway to Quality Education
+                        </h1>
+                        <p class="lead text-white-50 mb-4">
+                            Discover comprehensive educational resources designed to enhance learning experiences for students, educators, and lifelong learners.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#categories-section" class="btn btn-light btn-lg">
+                                <i class="bi bi-book me-2"></i>Explore Resources
+                            </a>
+                            <a href="#about" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-info-circle me-2"></i>Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <i class="bi bi-mortarboard display-1 text-white-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section id="featured" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Featured Resources</h2>
+                    <p class="lead text-muted">Handpicked educational materials for optimal learning</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-journal-text display-4 text-primary mb-3"></i>
+                            <h5 class="card-title">Interactive Textbooks</h5>
+                            <p class="card-text">Engaging digital textbooks with multimedia content and interactive exercises.</p>
+                            <a href="#resources" class="btn btn-primary">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-play-circle display-4 text-success mb-3"></i>
+                            <h5 class="card-title">Video Lectures</h5>
+                            <p class="card-text">High-quality video content from expert educators across various subjects.</p>
+                            <a href="#resources" class="btn btn-success">Watch Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-clipboard-check display-4 text-warning mb-3"></i>
+                            <h5 class="card-title">Practice Tests</h5>
+                            <p class="card-text">Comprehensive assessment tools to track progress and identify areas for improvement.</p>
+                            <a href="#resources" class="btn btn-warning">Start Test</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories-section" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Subject Categories</h2>
+                    <p class="lead text-muted">Browse resources by academic discipline</p>
+                </div>
+            </div>
+            
+            <!-- Category Listings -->
+            <div id="categories" class="row g-4 mb-5">
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card text-center p-4">
+                        <i class="bi bi-calculator display-3 text-primary mb-3"></i>
+                        <h5>Mathematics</h5>
+                        <p class="text-muted">Algebra, Calculus, Statistics, and more</p>
+                        <span class="badge bg-primary">120+ Resources</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card text-center p-4">
+                        <i class="bi bi-flask display-3 text-success mb-3"></i>
+                        <h5>Science</h5>
+                        <p class="text-muted">Physics, Chemistry, Biology, Earth Science</p>
+                        <span class="badge bg-success">95+ Resources</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card text-center p-4">
+                        <i class="bi bi-book display-3 text-info mb-3"></i>
+                        <h5>Literature</h5>
+                        <p class="text-muted">Classic texts, Poetry, Writing guides</p>
+                        <span class="badge bg-info">80+ Resources</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card text-center p-4">
+                        <i class="bi bi-globe display-3 text-warning mb-3"></i>
+                        <h5>History</h5>
+                        <p class="text-muted">World History, Civics, Geography</p>
+                        <span class="badge bg-warning">65+ Resources</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sample Resources -->
+            <div id="resources">
+                <h3 class="mb-4">Sample Resources</h3>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-file-earmark-pdf text-danger me-3" style="font-size: 2rem;"></i>
+                                    <div>
+                                        <h6 class="card-title mb-1">Advanced Calculus Study Guide</h6>
+                                        <small class="text-muted">Mathematics • PDF • 2.5 MB</small>
+                                    </div>
+                                </div>
+                                <p class="card-text">Comprehensive guide covering differential and integral calculus concepts.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">★★★★★ (4.8/5)</small>
+                                    <a href="#" class="btn btn-sm btn-outline-primary">Download</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-play-circle text-success me-3" style="font-size: 2rem;"></i>
+                                    <div>
+                                        <h6 class="card-title mb-1">Organic Chemistry Basics</h6>
+                                        <small class="text-muted">Science • Video • 45 mins</small>
+                                    </div>
+                                </div>
+                                <p class="card-text">Interactive video series explaining fundamental organic chemistry principles.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">★★★★☆ (4.6/5)</small>
+                                    <a href="#" class="btn btn-sm btn-outline-success">Watch</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-journal-text text-info me-3" style="font-size: 2rem;"></i>
+                                    <div>
+                                        <h6 class="card-title mb-1">Shakespeare's Hamlet Analysis</h6>
+                                        <small class="text-muted">Literature • Interactive • Web</small>
+                                    </div>
+                                </div>
+                                <p class="card-text">In-depth literary analysis with character studies and thematic exploration.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">★★★★★ (4.9/5)</small>
+                                    <a href="#" class="btn btn-sm btn-outline-info">Read</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-clipboard-check text-warning me-3" style="font-size: 2rem;"></i>
+                                    <div>
+                                        <h6 class="card-title mb-1">World War II Timeline Quiz</h6>
+                                        <small class="text-muted">History • Quiz • 20 questions</small>
+                                    </div>
+                                </div>
+                                <p class="card-text">Interactive quiz testing knowledge of key events and dates from WWII.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">★★★★☆ (4.4/5)</small>
+                                    <a href="#" class="btn btn-sm btn-outline-warning">Take Quiz</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 fw-bold mb-4">About EduHub</h2>
+                    
+                    <!-- Mission Statement -->
+                    <div id="mission" class="mb-5">
+                        <h4 class="text-primary mb-3">Our Mission</h4>
+                        <p class="lead">
+                            To democratize quality education by providing accessible, comprehensive, and engaging learning resources 
+                            that empower students, educators, and lifelong learners to achieve their academic goals and unlock their full potential.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="bi bi-people display-4 text-primary mb-3"></i>
+                                <h5>10,000+</h5>
+                                <p class="text-muted">Active Learners</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="bi bi-book display-4 text-success mb-3"></i>
+                                <h5>500+</h5>
+                                <p class="text-muted">Educational Resources</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="bi bi-award display-4 text-warning mb-3"></i>
+                                <h5>50+</h5>
+                                <p class="text-muted">Expert Educators</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div id="contact" class="contact-section">
+                        <h4 class="text-primary mb-4">Get in Touch</h4>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="contact-item">
+                                    <i class="bi bi-envelope display-6 text-primary mb-2"></i>
+                                    <h6>Email</h6>
+                                    <p class="text-muted">info@eduhub.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="contact-item">
+                                    <i class="bi bi-telephone display-6 text-success mb-2"></i>
+                                    <h6>Phone</h6>
+                                    <p class="text-muted">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="contact-item">
+                                    <i class="bi bi-geo-alt display-6 text-info mb-2"></i>
+                                    <h6>Office</h6>
+                                    <p class="text-muted">123 Education St, Learning City</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 EduHub. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="index.js"></script>
+</body>
+</html>
